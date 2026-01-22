@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\Audio\Vivyd.Audio\Vivyd.Audio.csproj" />
+    <ProjectReference Include="..\src\ECS\Vivyd.ECS.Standard\Vivyd.ECS.Standard.csproj" />
+    <ProjectReference Include="..\src\Inputs\Vivyd.Inputs.Keyboard\Vivyd.Inputs.Keyboards.csproj" />
+  </ItemGroup>
+
+</Project>

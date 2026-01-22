@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Assets\Vivyd.Assets\Vivyd.Assets.csproj" />
+    <ProjectReference Include="..\..\Audio\Vivyd.Audio.OpenAL\Vivyd.Audio.OpenAL.csproj" />
+    <ProjectReference Include="..\..\Core\Vivyd\Vivyd.csproj" />
+    <ProjectReference Include="..\..\ECS\Vivyd.ECS.Scenes\Vivyd.ECS.Scenes.csproj" />
+    <ProjectReference Include="..\..\Graphics\Vivyd.Graphics.DirectX\Vivyd.Graphics.DirectX.csproj" />
+    <ProjectReference Include="..\..\Graphics\Vivyd.Rendering\Vivyd.Rendering.csproj" />
+    <ProjectReference Include="..\..\Graphics\Vivyd.TextRendering\Vivyd.TextRendering.csproj" />
+    <ProjectReference Include="..\..\Inputs\Vivyd.Inputs.Keyboards.DirectX\Vivyd.Inputs.Keyboards.DirectX.csproj" />
+    <ProjectReference Include="..\..\Inputs\Vivyd.Inputs.Mice.DirectX\Vivyd.Inputs.Mice.DirectX.csproj" />
+    <ProjectReference Include="..\..\Loops\Vivyd.Loops\Vivyd.Loops.csproj" />
+    <ProjectReference Include="..\..\Windowing\Vivyd.Windowing.Silk\Vivyd.Windowing.Silk.csproj" />
+    <ProjectReference Include="..\..\Windowing\Vivyd.Windowing.WinForms\Vivyd.Windowing.WinForms.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="AppBuilder\" />
+  </ItemGroup>
+
+</Project>

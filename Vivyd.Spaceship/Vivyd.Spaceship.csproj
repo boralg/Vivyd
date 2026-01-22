@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="Assets\**\*.*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+    <None Remove="Assets\kongtext\kongtext.ttf" />
+    <None Remove="Assets\kongtext\license.txt" />
+    <None Remove="Assets\rainbow.frag" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\kongtext\kongtext.ttf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Assets\kongtext\license.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\StandardGame\Vivyd.StandardGame\Vivyd.StandardGame.csproj" />
+    <ProjectReference Include="..\Vivyd.DemoUtils\Vivyd.DemoUtils.csproj" />
+    <ProjectReference Include="..\Vivyd.Spritesheets.ECS\Vivyd.Spritesheets.ECS.csproj" />
+  </ItemGroup>
+	
+
+</Project>

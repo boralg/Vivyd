@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\ECS\Vivyd.ECS.Standard\Vivyd.ECS.Standard.csproj" />
+    <ProjectReference Include="..\src\Graphics\Vivyd.Spritesheets\Vivyd.Spritesheets.csproj" />
+  </ItemGroup>
+
+</Project>

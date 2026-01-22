@@ -1,0 +1,57 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <DisableFastUpToDateCheck>true</DisableFastUpToDateCheck>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Serilog" Version="2.11.0" />
+    <PackageReference Include="Serilog.Settings.AppSettings" Version="2.2.2" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="4.0.1" />
+    <PackageReference Include="Serilog.Sinks.Debug" Version="2.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Assets\Vivyd.Assets\Vivyd.Assets.csproj" />
+    <ProjectReference Include="..\Audio\Vivyd.Audio.OpenAL\Vivyd.Audio.OpenAL.csproj" />
+    <ProjectReference Include="..\ECS\Vivyd.ECS.Scenes\Vivyd.ECS.Scenes.csproj" />
+    <ProjectReference Include="..\Graphics\Vivyd.Graphics.DirectX\Vivyd.Graphics.DirectX.csproj" />
+    <ProjectReference Include="..\Graphics\Vivyd.Graphics\Vivyd.Graphics.csproj" />
+    <ProjectReference Include="..\Graphics\Vivyd.Rendering\Vivyd.Rendering.csproj" />
+    <ProjectReference Include="..\Graphics\Vivyd.TextRendering\Vivyd.TextRendering.csproj" />
+    <ProjectReference Include="..\Inputs\Vivyd.Inputs.DirectX\Vivyd.Inputs.DirectX.csproj" />
+    <ProjectReference Include="..\Inputs\Vivyd.Inputs.Keyboards.DirectX\Vivyd.Inputs.Keyboards.DirectX.csproj" />
+    <ProjectReference Include="..\Inputs\Vivyd.Inputs.Mice.DirectX\Vivyd.Inputs.Mice.DirectX.csproj" />
+    <ProjectReference Include="..\Loops\Vivyd.Loops\Vivyd.Loops.csproj" />
+    <ProjectReference Include="..\Windowing\Vivyd.Windowing.Silk\Vivyd.Windowing.Silk.csproj" />
+    <ProjectReference Include="..\Windowing\Vivyd.Windowing.WinForms\Vivyd.Windowing.WinForms.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+	<Content Include="Assets\**\*.*">
+		<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	</Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Fonts\ARIAL.TTF" />
+    <None Remove="Assets\Fonts\DroidSans.ttf" />
+    <None Remove="Assets\Fonts\DroidSans\Apache License.txt" />
+    <None Remove="Assets\Fonts\DroidSans\DroidSans-Bold.ttf" />
+    <None Remove="Assets\Fonts\DroidSans\DroidSans.ttf" />
+    <None Remove="Assets\Sounds\explosion.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Assets\Shaders\" />
+  </ItemGroup>
+
+</Project>

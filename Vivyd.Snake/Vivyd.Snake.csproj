@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\src\StandardGame\Vivyd.StandardGame\Vivyd.StandardGame.csproj" />
+    <ProjectReference Include="..\Vivyd.DemoUtils\Vivyd.DemoUtils.csproj" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<Content Include="Assets\**\*.*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Remove="Assets\apple.png" />
+	  <None Remove="Assets\death.wav" />
+	  <None Remove="Assets\kongtext\kongtext.ttf" />
+	  <None Remove="Assets\kongtext\license.txt" />
+	  <None Remove="Assets\move.wav" />
+	  <None Remove="Assets\pause.wav" />
+	  <None Remove="Assets\pickup.wav" />
+	  <None Remove="Assets\rainbow.frag" />
+	  <None Remove="Assets\snake_body_corner.png" />
+	  <None Remove="Assets\snake_head_eat.png" />
+	  <None Remove="Assets\snake_tail.png" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Content Update="Assets\snake_tail.png">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+
+</Project>

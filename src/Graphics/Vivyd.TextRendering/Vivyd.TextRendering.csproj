@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Assets\Vivyd.Assets\Vivyd.Assets.csproj" />
+    <ProjectReference Include="..\Vivyd.Rendering\Vivyd.Rendering.csproj" />
+    <ProjectReference Include="..\Vivyd.Spritesheets\Vivyd.Spritesheets.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Assets\AssetLoaders\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FontStashSharp" Version="1.1.8" />
+  </ItemGroup>
+
+</Project>

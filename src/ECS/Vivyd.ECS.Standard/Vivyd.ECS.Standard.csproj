@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Graphics\Vivyd.Rendering\Vivyd.Rendering.csproj" />
+    <ProjectReference Include="..\..\Graphics\Vivyd.TextRendering\Vivyd.TextRendering.csproj" />
+    <ProjectReference Include="..\..\Inputs\Vivyd.Inputs\Vivyd.Inputs.csproj" />
+    <ProjectReference Include="..\Vivyd.ECS\Vivyd.ECS.csproj" />
+    <ProjectReference Include="..\..\Windowing\Vivyd.Windowing\Vivyd.Windowing.csproj" />
+  </ItemGroup>
+
+</Project>
