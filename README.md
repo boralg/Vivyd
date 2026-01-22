@@ -4,9 +4,10 @@ Vivyd is a modular framework-based game engine with ECS support, written in C# (
 
 This repository contains the Vivyd framework in `src`, and two sample games in `Vivyd.Snake` and `Vivyd.Spaceship`.
 
-![Snake](docs/snake.gif?raw=true)
-
-![Spaceship](/docs/spaceship.gif?raw=true)
+<p align="center">
+  <img src="docs/snake.gif?raw=true" alt="Snake" width="25%">
+  <img src="docs/spaceship.gif?raw=true" alt="Spaceship" width="45%">
+</p>
 
 
 Vivyd is an old project, originally created for my bachelor's thesis. To learn more about the internals and philosophy, refer to my (anonymized) [paper](https://github.com/user-attachments/files/24803405/thesis.pdf).
